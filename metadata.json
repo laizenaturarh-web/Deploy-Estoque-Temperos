@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Estoque Supabase",
+  "description": "Sistema completo de controle de estoque com cadastro de produtos, quantidades atuais e mínimas, categorias e integração com Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
